@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Quran Premium — Mentions légales</title>
+<meta name="description" content="Politique de confidentialité et conditions d'utilisation de l'application Quran Premium." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%9C%3C/text%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #F6F2E8;
+    --surface: #FFFFFF;
+    --surface-2: #FBF8F0;
+    --border: #E3DCC9;
+    --ink: #10231B;
+    --ink-dim: #5C6B62;
+    --ink-faint: #93A196;
+    --accent: #8A6A2F;
+    --accent-deco: #B6923D;
+    --ring: #C9A34E;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #081712;
+      --surface: #0E271B;
+      --surface-2: #0F2A1E;
+      --border: #1C4232;
+      --ink: #F1ECDF;
+      --ink-dim: #9BB0A2;
+      --ink-faint: #647A6C;
+      --accent: #E7C978;
+      --accent-deco: #D8B45A;
+      --ring: #D8B45A;
+      color-scheme: dark;
+    }
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .masthead {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 56px 24px 40px;
+    text-align: center;
+  }
+
+  .mark { width: 46px; height: 46px; }
+
+  .wordmark {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: var(--ink);
+  }
+
+  .wordmark span {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.3em;
+    color: var(--accent-deco);
+    margin-top: 2px;
+  }
+
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 24px 96px;
+  }
+
+  .doc-title {
+    font-size: clamp(26px, 4vw, 34px);
+    font-weight: 700;
+    line-height: 1.2;
+    text-wrap: balance;
+    margin: 0 0 10px;
+  }
+
+  .doc-lede {
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--ink-dim);
+    margin: 0 0 20px;
+    max-width: 60ch;
+  }
+
+  .meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    font-size: 13px;
+    color: var(--ink-faint);
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 40px;
+  }
+
+  .meta-row b { color: var(--ink-dim); font-weight: 600; }
+
+  nav.jump {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 56px;
+  }
+
+  nav.jump a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    text-decoration: none;
+    padding: 9px 16px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+
+  nav.jump a:hover,
+  nav.jump a:focus-visible {
+    border-color: var(--ring);
+    color: var(--accent);
+  }
+
+  nav.jump a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+  section.doc { margin-bottom: 72px; scroll-margin-top: 24px; }
+
+  section.doc + section.doc {
+    padding-top: 56px;
+    border-top: 1px solid var(--border);
+  }
+
+  .doc-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 0 0 28px;
+  }
+
+  .doc-heading .eyebrow {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  .doc-heading h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 4px 0 0;
+    text-wrap: balance;
+  }
+
+  article.clause {
+    display: grid;
+    grid-template-columns: 40px 1fr;
+    gap: 18px;
+    margin-bottom: 30px;
+    scroll-margin-top: 24px;
+  }
+
+  .medallion {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ring);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent);
+    flex-shrink: 0;
+  }
+
+  .clause h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 8px 0 10px;
+    color: var(--ink);
+  }
+
+  .clause p {
+    font-size: 15.5px;
+    line-height: 1.68;
+    color: var(--ink-dim);
+    margin: 0;
+    max-width: 62ch;
+  }
+
+  footer {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--ink-faint);
+  }
+
+  footer a { color: var(--accent); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+
+  @media (max-width: 480px) {
+    article.clause { grid-template-columns: 32px 1fr; gap: 14px; }
+    .medallion { width: 32px; height: 32px; font-size: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="goldGrad" x1="50" y1="0" x2="50" y2="100" gradientUnits="userSpaceOnUse">
+        <stop offset="0" stop-color="var(--ring)" />
+        <stop offset="1" stop-color="var(--accent-deco)" />
+      </linearGradient>
+      <mask id="crescentMask">
+        <rect width="100" height="100" fill="black" />
+        <circle cx="50" cy="50" r="15" fill="white" />
+        <circle cx="58.25" cy="48.5" r="13.8" fill="black" />
+      </mask>
+    </defs>
+    <path d="M12,88 L12,46 Q12,8.4 50,8.4 Q88,8.4 88,46 L88,88"
+      stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M21,88 L21,49.6 Q21,17.4 50,17.4 Q79,17.4 79,49.6 L79,88"
+      stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round" />
+    <circle cx="50" cy="50" r="15" fill="url(#goldGrad)" mask="url(#crescentMask)" />
+    <polygon points="63,35 64.32,38.18 67.76,38.45 65.14,40.70 65.94,44.04 63,42.25 60.06,44.04 60.86,40.70 58.24,38.45 61.68,38.18" fill="url(#goldGrad)" />
+  </svg>
+  <div class="wordmark">QURAN PREMIUM<span>MENTIONS LÉGALES</span></div>
+</header>
+
+<main>
+  <h1 class="doc-title">Politique de confidentialité &amp; conditions d'utilisation</h1>
+  <p class="doc-lede">
+    Ce document rassemble la politique de confidentialité et les conditions
+    d'utilisation de l'application Quran Premium. Il correspond exactement au
+    texte affiché dans l'application, sous Profil → À propos.
+  </p>
+  <div class="meta-row">
+    <span><b>Dernière mise à jour</b> · 14 juillet 2026</span>
+    <span><b>Langue</b> · Français</span>
+    <span><b>Contact</b> · ziontech1998@gmail.com</span>
+  </div>
+
+  <nav class="jump" aria-label="Aller à">
+    <a href="#confidentialite">Politique de confidentialité</a>
+    <a href="#conditions">Conditions d'utilisation</a>
+  </nav>
+
+  <section class="doc" id="confidentialite">
+    <div class="doc-heading">
+      <div>
+        <div class="eyebrow">Document 1 / 2</div>
+        <h2>Politique de confidentialité</h2>
+      </div>
+    </div>
+
+    <article class="clause">
+      <div class="medallion">1</div>
+      <div>
+        <h3>Aucun compte, aucune collecte de données personnelles</h3>
+        <p>Quran Premium ne demande ni n'exige la création d'un compte.
+          L'application ne collecte, ne transmet et ne vend aucune donnée
+          personnelle identifiable (nom, e-mail, numéro de téléphone, etc.) à
+          l'éditeur ou à des tiers.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">2</div>
+      <div>
+        <h3>Données stockées uniquement sur votre appareil</h3>
+        <p>Vos favoris, signets, historique de lecture, réglages de lecture
+          (thème, police, récitateur, langue) et votre progression restent
+          stockés localement sur votre appareil (base de données locale).
+          Rien de tout cela n'est envoyé sur un serveur : si vous
+          désinstallez l'application ou effacez ses données, ces
+          informations sont définitivement supprimées.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">3</div>
+      <div>
+        <h3>Localisation (boussole Qibla)</h3>
+        <p>Avec votre autorisation, l'application accède à votre position
+          ponctuellement pour calculer la direction de la Qibla. Cette
+          position est utilisée uniquement sur l'appareil, n'est jamais
+          stockée ni transmise à l'éditeur ou à un tiers, et n'est pas
+          suivie en arrière-plan.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">4</div>
+      <div>
+        <h3>Notifications</h3>
+        <p>Les notifications (par exemple un rappel de lecture) sont
+          programmées localement par l'application sur votre appareil.
+          Elles ne reposent pas sur un service de notification push distant
+          et ne nécessitent donc pas l'envoi d'identifiant à un serveur.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">5</div>
+      <div>
+        <h3>Services tiers utilisés pour le contenu</h3>
+        <p>Pour afficher le texte du Coran, les traductions, l'audio des
+          récitations et les pages du Mushaf, l'application effectue des
+          requêtes réseau vers des services publics tiers : Al Quran Cloud
+          (api.alquran.cloud), Quran.com (api.quran.com et
+          android.quran.com) et Islamic Network (cdn.islamic.network). Ces
+          requêtes peuvent exposer votre adresse IP à ces services, comme
+          pour toute requête Internet standard ; l'éditeur ne leur
+          transmet aucune donnée personnelle supplémentaire vous
+          concernant.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">6</div>
+      <div>
+        <h3>Pas de publicité, pas de traceurs, pas d'analytique</h3>
+        <p>L'application n'intègre aucun outil publicitaire, aucun SDK
+          d'analyse d'audience ni aucun traceur tiers. Aucune mesure
+          d'utilisation n'est envoyée à l'éditeur.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">7</div>
+      <div>
+        <h3>Vos droits</h3>
+        <p>Vous pouvez à tout moment effacer les données locales de
+          l'application depuis les réglages de votre système d'exploitation,
+          ou la désinstaller pour supprimer l'ensemble des informations
+          stockées localement.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">8</div>
+      <div>
+        <h3>Modifications de cette politique</h3>
+        <p>Cette politique peut être mise à jour, notamment lors de l'ajout
+          de nouvelles fonctionnalités. La date de dernière mise à jour
+          figure en haut de cette page.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">9</div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pour toute question concernant la confidentialité de vos
+          données, vous pouvez nous écrire à
+          <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="doc" id="conditions">
+    <div class="doc-heading">
+      <div>
+        <div class="eyebrow">Document 2 / 2</div>
+        <h2>Conditions d'utilisation</h2>
+      </div>
+    </div>
+
+    <article class="clause">
+      <div class="medallion">1</div>
+      <div>
+        <h3>Acceptation des conditions</h3>
+        <p>En installant et en utilisant Quran Premium (« l'application »),
+          vous acceptez les présentes conditions d'utilisation. Si vous
+          n'êtes pas d'accord avec l'une de ces conditions, veuillez ne pas
+          utiliser l'application.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">2</div>
+      <div>
+        <h3>Description du service</h3>
+        <p>Quran Premium est une application de lecture, d'écoute et de
+          mémorisation du Coran : affichage du Coran (Mushaf en pages ou en
+          texte), traductions, récitations audio, boussole Qibla, favoris,
+          historique de lecture et outils de mémorisation. L'application ne
+          nécessite aucune création de compte.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">3</div>
+      <div>
+        <h3>Utilisation autorisée</h3>
+        <p>Vous vous engagez à utiliser l'application à des fins
+          personnelles, éducatives et religieuses, dans le respect du
+          contenu religieux qu'elle propose. Il est interdit d'exploiter
+          l'application à des fins illégales, de tenter d'en extraire,
+          redistribuer ou revendre le contenu à des fins commerciales sans
+          autorisation des ayants droit concernés, ou de perturber son
+          fonctionnement technique.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">4</div>
+      <div>
+        <h3>Contenu et propriété intellectuelle</h3>
+        <p>Le texte coranique est un texte religieux du domaine public. Les
+          traductions, translittérations et récitations audio proposées
+          dans l'application proviennent de services tiers publics (dont Al
+          Quran Cloud, Quran.com et Islamic Network) et restent la
+          propriété de leurs auteurs ou ayants droit respectifs. Le nom, le
+          logo et les éléments de design propres à Quran Premium restent la
+          propriété de l'éditeur de l'application.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">5</div>
+      <div>
+        <h3>Absence de garantie</h3>
+        <p>L'application est fournie « en l'état ». Bien que le plus grand
+          soin soit apporté à l'exactitude du texte coranique et des
+          traductions affichées, l'éditeur ne peut garantir l'absence
+          totale d'erreur et invite tout utilisateur constatant une
+          inexactitude à le signaler. L'application dépend de services
+          tiers (API et CDN externes) dont la disponibilité ne peut être
+          garantie en permanence.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">6</div>
+      <div>
+        <h3>Limitation de responsabilité</h3>
+        <p>Dans la mesure permise par la loi applicable, l'éditeur ne
+          pourra être tenu responsable des dommages indirects résultant de
+          l'utilisation ou de l'impossibilité d'utiliser l'application.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">7</div>
+      <div>
+        <h3>Modifications</h3>
+        <p>Ces conditions peuvent être mises à jour occasionnellement,
+          notamment lors de l'ajout de nouvelles fonctionnalités. La date
+          de dernière mise à jour figure en haut de cette page.</p>
+      </div>
+    </article>
+
+    <article class="clause">
+      <div class="medallion">8</div>
+      <div>
+        <h3>Contact</h3>
+        <p>Pour toute question concernant ces conditions, vous pouvez nous
+          écrire à
+          <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>.</p>
+      </div>
+    </article>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Quran Premium</span>
+  <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>
+</footer>
+
+</body>
+</html>
