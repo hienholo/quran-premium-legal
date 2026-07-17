@@ -19,7 +19,8 @@
     --accent-deco: #B6923D;
     --ring: #C9A34E;
     --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, sans-serif;
+      "Helvetica Neue", Arial, "Noto Sans Arabic", "Noto Kufi Arabic",
+      Tahoma, sans-serif;
     color-scheme: light;
   }
 
@@ -55,7 +56,7 @@
     flex-direction: column;
     align-items: center;
     gap: 10px;
-    padding: 56px 24px 40px;
+    padding: 56px 24px 28px;
     text-align: center;
   }
 
@@ -75,6 +76,38 @@
     letter-spacing: 0.3em;
     color: var(--accent-deco);
     margin-top: 2px;
+  }
+
+  .lang-switch {
+    display: flex;
+    gap: 6px;
+    margin-top: 18px;
+    padding: 4px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--surface);
+  }
+
+  .lang-switch button {
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink-dim);
+    cursor: pointer;
+  }
+
+  .lang-switch button[aria-selected="true"] {
+    background: var(--accent-deco);
+    color: var(--surface);
+  }
+
+  .lang-switch button:focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
   }
 
   main {
@@ -98,6 +131,9 @@
     margin: 0 0 20px;
     max-width: 60ch;
   }
+
+  [dir="rtl"] .doc-lede,
+  [dir="rtl"] .clause p { max-width: none; }
 
   .meta-row {
     display: flex;
@@ -249,249 +285,260 @@
     <circle cx="50" cy="50" r="15" fill="url(#goldGrad)" mask="url(#crescentMask)" />
     <polygon points="63,35 64.32,38.18 67.76,38.45 65.14,40.70 65.94,44.04 63,42.25 60.06,44.04 60.86,40.70 58.24,38.45 61.68,38.18" fill="url(#goldGrad)" />
   </svg>
-  <div class="wordmark">QURAN PREMIUM<span>MENTIONS LÉGALES</span></div>
+  <div class="wordmark">QURAN PREMIUM<span id="wordmarkSub">MENTIONS LÉGALES</span></div>
+
+  <div class="lang-switch" role="tablist" aria-label="Langue / Language / اللغة">
+    <button type="button" data-lang-btn="fr" role="tab">Français</button>
+    <button type="button" data-lang-btn="en" role="tab">English</button>
+    <button type="button" data-lang-btn="ar" role="tab">العربية</button>
+  </div>
 </header>
 
 <main>
-  <h1 class="doc-title">Politique de confidentialité &amp; conditions d'utilisation</h1>
-  <p class="doc-lede">
-    Ce document rassemble la politique de confidentialité et les conditions
-    d'utilisation de l'application Quran Premium. Il correspond exactement au
-    texte affiché dans l'application, sous Profil → À propos.
-  </p>
+  <h1 class="doc-title" id="docTitle"></h1>
+  <p class="doc-lede" id="docLede"></p>
   <div class="meta-row">
-    <span><b>Dernière mise à jour</b> · 14 juillet 2026</span>
-    <span><b>Langue</b> · Français</span>
-    <span><b>Contact</b> · ziontech1998@gmail.com</span>
+    <span><b id="metaUpdatedLabel"></b> <span id="metaUpdatedValue"></span></span>
+    <span><b id="metaContactLabel"></b> ziontech1998@gmail.com</span>
   </div>
 
   <nav class="jump" aria-label="Aller à">
-    <a href="#confidentialite">Politique de confidentialité</a>
-    <a href="#conditions">Conditions d'utilisation</a>
+    <a href="#confidentialite" id="navPrivacyLink"></a>
+    <a href="#conditions" id="navTermsLink"></a>
   </nav>
 
   <section class="doc" id="confidentialite">
     <div class="doc-heading">
       <div>
-        <div class="eyebrow">Document 1 / 2</div>
-        <h2>Politique de confidentialité</h2>
+        <div class="eyebrow" id="privacyEyebrow"></div>
+        <h2 id="privacyTitle"></h2>
       </div>
     </div>
-
-    <article class="clause">
-      <div class="medallion">1</div>
-      <div>
-        <h3>Aucun compte, aucune collecte de données personnelles</h3>
-        <p>Quran Premium ne demande ni n'exige la création d'un compte.
-          L'application ne collecte, ne transmet et ne vend aucune donnée
-          personnelle identifiable (nom, e-mail, numéro de téléphone, etc.) à
-          l'éditeur ou à des tiers.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">2</div>
-      <div>
-        <h3>Données stockées uniquement sur votre appareil</h3>
-        <p>Vos favoris, signets, historique de lecture, réglages de lecture
-          (thème, police, récitateur, langue) et votre progression restent
-          stockés localement sur votre appareil (base de données locale).
-          Rien de tout cela n'est envoyé sur un serveur : si vous
-          désinstallez l'application ou effacez ses données, ces
-          informations sont définitivement supprimées.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">3</div>
-      <div>
-        <h3>Localisation (boussole Qibla)</h3>
-        <p>Avec votre autorisation, l'application accède à votre position
-          ponctuellement pour calculer la direction de la Qibla. Cette
-          position est utilisée uniquement sur l'appareil, n'est jamais
-          stockée ni transmise à l'éditeur ou à un tiers, et n'est pas
-          suivie en arrière-plan.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">4</div>
-      <div>
-        <h3>Notifications</h3>
-        <p>Les notifications (par exemple un rappel de lecture) sont
-          programmées localement par l'application sur votre appareil.
-          Elles ne reposent pas sur un service de notification push distant
-          et ne nécessitent donc pas l'envoi d'identifiant à un serveur.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">5</div>
-      <div>
-        <h3>Services tiers utilisés pour le contenu</h3>
-        <p>Pour afficher le texte du Coran, les traductions, l'audio des
-          récitations et les pages du Mushaf, l'application effectue des
-          requêtes réseau vers des services publics tiers : Al Quran Cloud
-          (api.alquran.cloud), Quran.com (api.quran.com et
-          android.quran.com) et Islamic Network (cdn.islamic.network). Ces
-          requêtes peuvent exposer votre adresse IP à ces services, comme
-          pour toute requête Internet standard ; l'éditeur ne leur
-          transmet aucune donnée personnelle supplémentaire vous
-          concernant.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">6</div>
-      <div>
-        <h3>Pas de publicité, pas de traceurs, pas d'analytique</h3>
-        <p>L'application n'intègre aucun outil publicitaire, aucun SDK
-          d'analyse d'audience ni aucun traceur tiers. Aucune mesure
-          d'utilisation n'est envoyée à l'éditeur.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">7</div>
-      <div>
-        <h3>Vos droits</h3>
-        <p>Vous pouvez à tout moment effacer les données locales de
-          l'application depuis les réglages de votre système d'exploitation,
-          ou la désinstaller pour supprimer l'ensemble des informations
-          stockées localement.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">8</div>
-      <div>
-        <h3>Modifications de cette politique</h3>
-        <p>Cette politique peut être mise à jour, notamment lors de l'ajout
-          de nouvelles fonctionnalités. La date de dernière mise à jour
-          figure en haut de cette page.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">9</div>
-      <div>
-        <h3>Contact</h3>
-        <p>Pour toute question concernant la confidentialité de vos
-          données, vous pouvez nous écrire à
-          <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>.</p>
-      </div>
-    </article>
+    <div id="privacyBody"></div>
   </section>
 
   <section class="doc" id="conditions">
     <div class="doc-heading">
       <div>
-        <div class="eyebrow">Document 2 / 2</div>
-        <h2>Conditions d'utilisation</h2>
+        <div class="eyebrow" id="termsEyebrow"></div>
+        <h2 id="termsTitle"></h2>
       </div>
     </div>
-
-    <article class="clause">
-      <div class="medallion">1</div>
-      <div>
-        <h3>Acceptation des conditions</h3>
-        <p>En installant et en utilisant Quran Premium (« l'application »),
-          vous acceptez les présentes conditions d'utilisation. Si vous
-          n'êtes pas d'accord avec l'une de ces conditions, veuillez ne pas
-          utiliser l'application.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">2</div>
-      <div>
-        <h3>Description du service</h3>
-        <p>Quran Premium est une application de lecture, d'écoute et de
-          mémorisation du Coran : affichage du Coran (Mushaf en pages ou en
-          texte), traductions, récitations audio, boussole Qibla, favoris,
-          historique de lecture et outils de mémorisation. L'application ne
-          nécessite aucune création de compte.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">3</div>
-      <div>
-        <h3>Utilisation autorisée</h3>
-        <p>Vous vous engagez à utiliser l'application à des fins
-          personnelles, éducatives et religieuses, dans le respect du
-          contenu religieux qu'elle propose. Il est interdit d'exploiter
-          l'application à des fins illégales, de tenter d'en extraire,
-          redistribuer ou revendre le contenu à des fins commerciales sans
-          autorisation des ayants droit concernés, ou de perturber son
-          fonctionnement technique.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">4</div>
-      <div>
-        <h3>Contenu et propriété intellectuelle</h3>
-        <p>Le texte coranique est un texte religieux du domaine public. Les
-          traductions, translittérations et récitations audio proposées
-          dans l'application proviennent de services tiers publics (dont Al
-          Quran Cloud, Quran.com et Islamic Network) et restent la
-          propriété de leurs auteurs ou ayants droit respectifs. Le nom, le
-          logo et les éléments de design propres à Quran Premium restent la
-          propriété de l'éditeur de l'application.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">5</div>
-      <div>
-        <h3>Absence de garantie</h3>
-        <p>L'application est fournie « en l'état ». Bien que le plus grand
-          soin soit apporté à l'exactitude du texte coranique et des
-          traductions affichées, l'éditeur ne peut garantir l'absence
-          totale d'erreur et invite tout utilisateur constatant une
-          inexactitude à le signaler. L'application dépend de services
-          tiers (API et CDN externes) dont la disponibilité ne peut être
-          garantie en permanence.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">6</div>
-      <div>
-        <h3>Limitation de responsabilité</h3>
-        <p>Dans la mesure permise par la loi applicable, l'éditeur ne
-          pourra être tenu responsable des dommages indirects résultant de
-          l'utilisation ou de l'impossibilité d'utiliser l'application.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">7</div>
-      <div>
-        <h3>Modifications</h3>
-        <p>Ces conditions peuvent être mises à jour occasionnellement,
-          notamment lors de l'ajout de nouvelles fonctionnalités. La date
-          de dernière mise à jour figure en haut de cette page.</p>
-      </div>
-    </article>
-
-    <article class="clause">
-      <div class="medallion">8</div>
-      <div>
-        <h3>Contact</h3>
-        <p>Pour toute question concernant ces conditions, vous pouvez nous
-          écrire à
-          <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>.</p>
-      </div>
-    </article>
+    <div id="termsBody"></div>
   </section>
 </main>
 
 <footer>
-  <span>© 2026 Quran Premium</span>
+  <span id="footerCopy">© 2026 Quran Premium</span>
   <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>
 </footer>
+
+<script>
+  var CONTENT = {
+    fr: {
+      title: "Politique de confidentialité &amp; conditions d'utilisation",
+      lede: "Ce document rassemble la politique de confidentialité et les conditions d'utilisation de l'application Quran Premium. Il correspond exactement au texte affiché dans l'application, sous Profil → À propos.",
+      updatedLabel: "Dernière mise à jour :",
+      updatedValue: "14 juillet 2026",
+      contactLabel: "Contact :",
+      wordmarkSub: "MENTIONS LÉGALES",
+      navPrivacy: "Politique de confidentialité",
+      navTerms: "Conditions d'utilisation",
+      privacyEyebrow: "Document 1 / 2",
+      privacyTitle: "Politique de confidentialité",
+      termsEyebrow: "Document 2 / 2",
+      termsTitle: "Conditions d'utilisation",
+      footerCopy: "© 2026 Quran Premium",
+      privacy: [
+        ["Aucun compte, aucune collecte de données personnelles",
+         "Quran Premium ne demande ni n'exige la création d'un compte. L'application ne collecte, ne transmet et ne vend aucune donnée personnelle identifiable (nom, e-mail, numéro de téléphone, etc.) à l'éditeur ou à des tiers."],
+        ["Données stockées uniquement sur votre appareil",
+         "Vos favoris, signets, historique de lecture, réglages de lecture (thème, police, récitateur, langue) et votre progression restent stockés localement sur votre appareil (base de données locale). Rien de tout cela n'est envoyé sur un serveur : si vous désinstallez l'application ou effacez ses données, ces informations sont définitivement supprimées."],
+        ["Localisation (boussole Qibla)",
+         "Avec votre autorisation, l'application accède à votre position ponctuellement pour calculer la direction de la Qibla. Cette position est utilisée uniquement sur l'appareil, n'est jamais stockée ni transmise à l'éditeur ou à un tiers, et n'est pas suivie en arrière-plan."],
+        ["Notifications",
+         "Les notifications (par exemple un rappel de lecture) sont programmées localement par l'application sur votre appareil. Elles ne reposent pas sur un service de notification push distant et ne nécessitent donc pas l'envoi d'identifiant à un serveur."],
+        ["Services tiers utilisés pour le contenu",
+         "Pour afficher le texte du Coran, les traductions, l'audio des récitations et les pages du Mushaf, l'application effectue des requêtes réseau vers des services publics tiers : Al Quran Cloud (api.alquran.cloud), Quran.com (api.quran.com et android.quran.com) et Islamic Network (cdn.islamic.network). Ces requêtes peuvent exposer votre adresse IP à ces services, comme pour toute requête Internet standard ; l'éditeur ne leur transmet aucune donnée personnelle supplémentaire vous concernant."],
+        ["Pas de publicité, pas de traceurs, pas d'analytique",
+         "L'application n'intègre aucun outil publicitaire, aucun SDK d'analyse d'audience ni aucun traceur tiers. Aucune mesure d'utilisation n'est envoyée à l'éditeur."],
+        ["Vos droits",
+         "Vous pouvez à tout moment effacer les données locales de l'application depuis les réglages de votre système d'exploitation, ou la désinstaller pour supprimer l'ensemble des informations stockées localement."],
+        ["Modifications de cette politique",
+         "Cette politique peut être mise à jour, notamment lors de l'ajout de nouvelles fonctionnalités. La date de dernière mise à jour figure en haut de cette page."],
+        ["Contact",
+         "Pour toute question concernant la confidentialité de vos données, vous pouvez nous écrire à ziontech1998@gmail.com."]
+      ],
+      terms: [
+        ["Acceptation des conditions",
+         "En installant et en utilisant Quran Premium (« l'application »), vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord avec l'une de ces conditions, veuillez ne pas utiliser l'application."],
+        ["Description du service",
+         "Quran Premium est une application de lecture, d'écoute et de mémorisation du Coran : affichage du Coran (Mushaf en pages ou en texte), traductions, récitations audio, boussole Qibla, favoris, historique de lecture et outils de mémorisation. L'application ne nécessite aucune création de compte."],
+        ["Utilisation autorisée",
+         "Vous vous engagez à utiliser l'application à des fins personnelles, éducatives et religieuses, dans le respect du contenu religieux qu'elle propose. Il est interdit d'exploiter l'application à des fins illégales, de tenter d'en extraire, redistribuer ou revendre le contenu à des fins commerciales sans autorisation des ayants droit concernés, ou de perturber son fonctionnement technique."],
+        ["Contenu et propriété intellectuelle",
+         "Le texte coranique est un texte religieux du domaine public. Les traductions, translittérations et récitations audio proposées dans l'application proviennent de services tiers publics (dont Al Quran Cloud, Quran.com et Islamic Network) et restent la propriété de leurs auteurs ou ayants droit respectifs. Le nom, le logo et les éléments de design propres à Quran Premium restent la propriété de l'éditeur de l'application."],
+        ["Absence de garantie",
+         "L'application est fournie « en l'état ». Bien que le plus grand soin soit apporté à l'exactitude du texte coranique et des traductions affichées, l'éditeur ne peut garantir l'absence totale d'erreur et invite tout utilisateur constatant une inexactitude à le signaler. L'application dépend de services tiers (API et CDN externes) dont la disponibilité ne peut être garantie en permanence."],
+        ["Limitation de responsabilité",
+         "Dans la mesure permise par la loi applicable, l'éditeur ne pourra être tenu responsable des dommages indirects résultant de l'utilisation ou de l'impossibilité d'utiliser l'application."],
+        ["Modifications",
+         "Ces conditions peuvent être mises à jour occasionnellement, notamment lors de l'ajout de nouvelles fonctionnalités. La date de dernière mise à jour figure en haut de cette page."],
+        ["Contact",
+         "Pour toute question concernant ces conditions, vous pouvez nous écrire à ziontech1998@gmail.com."]
+      ]
+    },
+    en: {
+      title: "Privacy Policy &amp; Terms of Use",
+      lede: "This document brings together the privacy policy and terms of use for the Quran Premium app. It matches exactly the text shown in the app, under Profile → About.",
+      updatedLabel: "Last updated:",
+      updatedValue: "July 14, 2026",
+      contactLabel: "Contact:",
+      wordmarkSub: "LEGAL",
+      navPrivacy: "Privacy Policy",
+      navTerms: "Terms of Use",
+      privacyEyebrow: "Document 1 / 2",
+      privacyTitle: "Privacy Policy",
+      termsEyebrow: "Document 2 / 2",
+      termsTitle: "Terms of Use",
+      footerCopy: "© 2026 Quran Premium",
+      privacy: [
+        ["No account, no personal data collection",
+         "Quran Premium does not require or request account creation. The app does not collect, transmit, or sell any personally identifiable data (name, email, phone number, etc.) to the publisher or to third parties."],
+        ["Data stored only on your device",
+         "Your favorites, bookmarks, reading history, reading preferences (theme, font, reciter, language) and progress remain stored locally on your device (local database). None of this is sent to a server: if you uninstall the app or clear its data, this information is permanently deleted."],
+        ["Location (Qibla compass)",
+         "With your permission, the app accesses your location on a one-off basis to calculate the Qibla direction. This location is used only on the device, is never stored or transmitted to the publisher or a third party, and is not tracked in the background."],
+        ["Notifications",
+         "Notifications (for example a reading reminder) are scheduled locally by the app on your device. They do not rely on a remote push-notification service and therefore do not require sending an identifier to a server."],
+        ["Third-party services used for content",
+         "To display the text of the Quran, translations, recitation audio, and Mushaf pages, the app makes network requests to public third-party services: Al Quran Cloud (api.alquran.cloud), Quran.com (api.quran.com and android.quran.com), and Islamic Network (cdn.islamic.network). These requests may expose your IP address to these services, as with any standard internet request; the publisher does not transmit any additional personal data about you to them."],
+        ["No advertising, no trackers, no analytics",
+         "The app does not integrate any advertising tool, audience-measurement SDK, or third-party tracker. No usage data is sent to the publisher."],
+        ["Your rights",
+         "You can erase the app's local data at any time from your operating system's settings, or uninstall it to remove all locally stored information."],
+        ["Changes to this policy",
+         "This policy may be updated from time to time, in particular when new features are added. The last-updated date appears at the top of this page."],
+        ["Contact",
+         "For any question regarding the privacy of your data, you can write to us at ziontech1998@gmail.com."]
+      ],
+      terms: [
+        ["Acceptance of the terms",
+         "By installing and using Quran Premium (“the app”), you accept these terms of use. If you do not agree with any of these terms, please do not use the app."],
+        ["Description of the service",
+         "Quran Premium is an app for reading, listening to, and memorizing the Quran: Quran display (Mushaf pages or plain text), translations, audio recitations, Qibla compass, favorites, reading history, and memorization tools. The app does not require creating an account."],
+        ["Permitted use",
+         "You agree to use the app for personal, educational, and religious purposes, with respect for the religious content it provides. It is prohibited to use the app for unlawful purposes, to attempt to extract, redistribute, or resell its content for commercial purposes without authorization from the relevant rights holders, or to disrupt its technical operation."],
+        ["Content and intellectual property",
+         "The Quranic text is a religious text in the public domain. The translations, transliterations, and audio recitations offered in the app come from public third-party services (including Al Quran Cloud, Quran.com, and Islamic Network) and remain the property of their respective authors or rights holders. The Quran Premium name, logo, and design elements remain the property of the app's publisher."],
+        ["No warranty",
+         "The app is provided “as is.” While great care is taken to ensure the accuracy of the Quranic text and translations displayed, the publisher cannot guarantee the complete absence of errors and invites any user who notices an inaccuracy to report it. The app depends on third-party services (external APIs and CDNs) whose availability cannot be guaranteed at all times."],
+        ["Limitation of liability",
+         "To the extent permitted by applicable law, the publisher shall not be held liable for indirect damages resulting from the use of, or inability to use, the app."],
+        ["Changes",
+         "These terms may be updated from time to time, in particular when new features are added. The last-updated date appears at the top of this page."],
+        ["Contact",
+         "For any question regarding these terms, you can write to us at ziontech1998@gmail.com."]
+      ]
+    },
+    ar: {
+      title: "سياسة الخصوصية وشروط الاستخدام",
+      lede: "يجمع هذا المستند سياسة الخصوصية وشروط الاستخدام الخاصة بتطبيق Quran Premium، وهو مطابق تمامًا للنص المعروض في التطبيق، ضمن الملف الشخصي ← حول التطبيق.",
+      updatedLabel: "آخر تحديث:",
+      updatedValue: "14 يوليو 2026",
+      contactLabel: "التواصل:",
+      wordmarkSub: "الشؤون القانونية",
+      navPrivacy: "سياسة الخصوصية",
+      navTerms: "شروط الاستخدام",
+      privacyEyebrow: "المستند 1 / 2",
+      privacyTitle: "سياسة الخصوصية",
+      termsEyebrow: "المستند 2 / 2",
+      termsTitle: "شروط الاستخدام",
+      footerCopy: "© 2026 Quran Premium — جميع الحقوق محفوظة",
+      privacy: [
+        ["لا يوجد حساب، ولا جمع لبيانات شخصية",
+         "لا يتطلب تطبيق Quran Premium إنشاء حساب. لا يقوم التطبيق بجمع أو نقل أو بيع أي بيانات شخصية يمكن التعرف عليها (الاسم، البريد الإلكتروني، رقم الهاتف، إلخ) للناشر أو لأطراف ثالثة."],
+        ["البيانات مخزَّنة محليًا على جهازك فقط",
+         "تبقى مفضلاتك وإشاراتك المرجعية وسجل قراءتك وإعدادات القراءة (المظهر، الخط، القارئ، اللغة) وتقدمك مخزَّنة محليًا على جهازك (قاعدة بيانات محلية). لا شيء من هذا يُرسل إلى خادم: إذا قمت بإلغاء تثبيت التطبيق أو مسح بياناته، تُحذف هذه المعلومات نهائيًا."],
+        ["تحديد الموقع (بوصلة القبلة)",
+         "بإذنك، يصل التطبيق إلى موقعك بشكل مؤقت لحساب اتجاه القبلة. يُستخدم هذا الموقع فقط على الجهاز، ولا يُخزَّن أو يُنقل أبدًا إلى الناشر أو إلى طرف ثالث، ولا تتم متابعته في الخلفية."],
+        ["الإشعارات",
+         "تتم برمجة الإشعارات (مثل تذكير بالقراءة) محليًا بواسطة التطبيق على جهازك. لا تعتمد هذه الإشعارات على خدمة إشعارات فورية عن بُعد، وبالتالي لا تتطلب إرسال أي معرّف إلى خادم."],
+        ["خدمات الطرف الثالث المستخدمة للمحتوى",
+         "لعرض نص القرآن الكريم والترجمات وتسجيلات التلاوة الصوتية وصفحات المصحف، يقوم التطبيق بإجراء طلبات شبكة إلى خدمات عامة تابعة لأطراف ثالثة: Al Quran Cloud (api.alquran.cloud)، وQuran.com (api.quran.com وandroid.quran.com)، وIslamic Network (cdn.islamic.network). قد تُعرّض هذه الطلبات عنوان IP الخاص بك لهذه الخدمات، كما هو الحال مع أي طلب إنترنت عادي؛ ولا ينقل الناشر أي بيانات شخصية إضافية عنك إليها."],
+        ["لا إعلانات، لا متعقبات، لا تحليلات",
+         "لا يدمج التطبيق أي أداة إعلانية أو أداة قياس جمهور أو أي متعقب تابع لطرف ثالث. لا تُرسل أي بيانات استخدام إلى الناشر."],
+        ["حقوقك",
+         "يمكنك في أي وقت حذف البيانات المحلية للتطبيق من إعدادات نظام التشغيل الخاص بك، أو إلغاء تثبيته لإزالة جميع المعلومات المخزَّنة محليًا."],
+        ["تعديلات على هذه السياسة",
+         "يمكن تحديث هذه السياسة من وقت لآخر، لا سيما عند إضافة ميزات جديدة. يظهر تاريخ آخر تحديث أعلى هذه الصفحة."],
+        ["التواصل",
+         "لأي سؤال يتعلق بخصوصية بياناتك، يمكنك مراسلتنا على العنوان ziontech1998@gmail.com."]
+      ],
+      terms: [
+        ["قبول الشروط",
+         "من خلال تثبيت واستخدام Quran Premium (“التطبيق”)، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على أي من هذه الشروط، يُرجى عدم استخدام التطبيق."],
+        ["وصف الخدمة",
+         "Quran Premium هو تطبيق لقراءة القرآن الكريم والاستماع إليه وحفظه: عرض القرآن (صفحات المصحف أو النص)، والترجمات، والتلاوات الصوتية، وبوصلة القبلة، والمفضلات، وسجل القراءة، وأدوات الحفظ. لا يتطلب التطبيق إنشاء أي حساب."],
+        ["الاستخدام المسموح به",
+         "أنت تلتزم باستخدام التطبيق لأغراض شخصية وتعليمية ودينية، مع احترام المحتوى الديني الذي يقدمه. يُحظر استغلال التطبيق لأغراض غير قانونية، أو محاولة استخراج أو إعادة توزيع أو إعادة بيع المحتوى لأغراض تجارية دون إذن من أصحاب الحقوق المعنيين، أو تعطيل عمله التقني."],
+        ["المحتوى والملكية الفكرية",
+         "النص القرآني نص ديني يقع في الملكية العامة. الترجمات والنقل الصوتي والتلاوات الصوتية المقدمة في التطبيق تأتي من خدمات عامة تابعة لأطراف ثالثة (بما في ذلك Al Quran Cloud وQuran.com وIslamic Network) وتبقى ملكًا لأصحابها أو لأصحاب الحقوق المعنيين. يبقى اسم Quran Premium وشعاره وعناصر تصميمه الخاصة ملكًا لناشر التطبيق."],
+        ["عدم الضمان",
+         "يُقدَّم التطبيق “كما هو”. على الرغم من العناية الكبيرة المبذولة لضمان دقة النص القرآني والترجمات المعروضة، لا يمكن للناشر ضمان الغياب التام للأخطاء، ويدعو أي مستخدم يلاحظ عدم دقة إلى الإبلاغ عنها. يعتمد التطبيق على خدمات تابعة لأطراف ثالثة (واجهات برمجة تطبيقات وشبكات توصيل محتوى خارجية) لا يمكن ضمان توفرها بشكل دائم."],
+        ["تحديد المسؤولية",
+         "في الحدود التي يسمح بها القانون المعمول به، لا يتحمل الناشر المسؤولية عن الأضرار غير المباشرة الناتجة عن استخدام التطبيق أو عدم القدرة على استخدامه."],
+        ["التعديلات",
+         "يمكن تحديث هذه الشروط من وقت لآخر، لا سيما عند إضافة ميزات جديدة. يظهر تاريخ آخر تحديث أعلى هذه الصفحة."],
+        ["التواصل",
+         "لأي سؤال يتعلق بهذه الشروط، يمكنك مراسلتنا على العنوان ziontech1998@gmail.com."]
+      ]
+    }
+  };
+
+  function renderSections(list) {
+    return list.map(function (pair, i) {
+      return '<article class="clause"><div class="medallion">' + (i + 1) +
+        '</div><div><h3>' + pair[0] + '</h3><p>' + pair[1] + '</p></div></article>';
+    }).join('');
+  }
+
+  function setLang(lang) {
+    var c = CONTENT[lang] || CONTENT.fr;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    document.title = 'Quran Premium — ' + c.privacyTitle + ' / ' + c.termsTitle;
+
+    document.getElementById('wordmarkSub').textContent = c.wordmarkSub;
+    document.getElementById('docTitle').innerHTML = c.title;
+    document.getElementById('docLede').textContent = c.lede;
+    document.getElementById('metaUpdatedLabel').textContent = c.updatedLabel;
+    document.getElementById('metaUpdatedValue').textContent = c.updatedValue;
+    document.getElementById('metaContactLabel').textContent = c.contactLabel;
+    document.getElementById('navPrivacyLink').textContent = c.navPrivacy;
+    document.getElementById('navTermsLink').textContent = c.navTerms;
+    document.getElementById('privacyEyebrow').textContent = c.privacyEyebrow;
+    document.getElementById('privacyTitle').textContent = c.privacyTitle;
+    document.getElementById('termsEyebrow').textContent = c.termsEyebrow;
+    document.getElementById('termsTitle').textContent = c.termsTitle;
+    document.getElementById('footerCopy').textContent = c.footerCopy;
+    document.getElementById('privacyBody').innerHTML = renderSections(c.privacy);
+    document.getElementById('termsBody').innerHTML = renderSections(c.terms);
+
+    document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+      btn.setAttribute('aria-selected', btn.dataset.langBtn === lang ? 'true' : 'false');
+    });
+    try { localStorage.setItem('legalLang', lang); } catch (e) {}
+  }
+
+  document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
+    btn.addEventListener('click', function () { setLang(btn.dataset.langBtn); });
+  });
+
+  var saved = null;
+  try { saved = localStorage.getItem('legalLang'); } catch (e) {}
+  setLang(saved || 'fr');
+</script>
 
 </body>
 </html>
