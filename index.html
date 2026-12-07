@@ -2,292 +2,292 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Quran Premium — Mentions légales</title>
-<meta name="description" content="Politique de confidentialité et conditions d'utilisation de l'application Quran Premium." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%9C%3C/text%3E%3C/svg%3E" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Quran Kareem — Mentions légales</title>
+<meta name="description" content="Politique de confidentialité et conditions d'utilisation de l'application Quran Kareem." />
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+<meta name="theme-color" content="#F2F2F2" media="(prefers-color-scheme: light)" />
+<link rel="icon" type="image/png" href="icon.png" />
+<link rel="apple-touch-icon" href="icon.png" />
 <style>
+  @font-face { font-family: "Inter"; src: url("fonts/Inter-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Inter"; src: url("fonts/Inter-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Cormorant Garamond"; src: url("fonts/CormorantGaramond-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+  @font-face { font-family: "Tajawal"; src: url("fonts/Tajawal-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+  @font-face { font-family: "Tajawal"; src: url("fonts/Tajawal-Bold.ttf") format("truetype"); font-weight: 600 700; font-display: swap; }
+
+  /* Verre Noir, as in the app; Verre Blanc below when the device is light. */
   :root {
-    --bg: #F6F2E8;
-    --surface: #FFFFFF;
-    --surface-2: #FBF8F0;
-    --border: #E3DCC9;
-    --ink: #10231B;
-    --ink-dim: #5C6B62;
-    --ink-faint: #93A196;
-    --accent: #8A6A2F;
-    --accent-deco: #B6923D;
-    --ring: #C9A34E;
-    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, "Noto Sans Arabic", "Noto Kufi Arabic",
-      Tahoma, sans-serif;
-    color-scheme: light;
+    color-scheme: dark light;
+    --bg: #000000;
+    --ink: #FFFFFF;
+    --label: #C8C8C8;
+    --muted: #A3A3A3;
+    --faint: #6B6B6B;
+    --divider: rgba(255, 255, 255, .10);
+    --glass: linear-gradient(160deg, rgba(255,255,255,.12) 0%, rgba(255,255,255,.024) 55%, rgba(255,255,255,.06) 100%);
+    --glass-hero: linear-gradient(150deg, rgba(255,255,255,.18) 0%, rgba(255,255,255,.04) 55%, rgba(255,255,255,.07) 100%);
+    --glass-border: rgba(255, 255, 255, .18);
+    --glass-hero-border: rgba(255, 255, 255, .28);
+    --glass-highlight: rgba(255, 255, 255, .38);
+    --glass-shadow: 0 12px 32px rgba(0, 0, 0, .6);
+    --tile: linear-gradient(160deg, rgba(255,255,255,.22), rgba(255,255,255,.06));
+    --tile-border: rgba(255, 255, 255, .20);
+    --tile-highlight: rgba(255, 255, 255, .45);
+    --pill: rgba(255, 255, 255, .12);
+    --pill-border: rgba(255, 255, 255, .28);
+    --button: linear-gradient(180deg, #FFFFFF, #DADADA);
+    --on-button: #000000;
+    --button-shadow: 0 6px 18px rgba(255, 255, 255, .18);
+    --halo-1: rgba(255, 255, 255, .20);
+    --halo-2: rgba(255, 255, 255, .14);
+    --halo-3: rgba(255, 255, 255, .12);
+    --ui: "Inter", "Tajawal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --serif: "Cormorant Garamond", "Tajawal", Georgia, serif;
   }
 
-  @media (prefers-color-scheme: dark) {
+  @media (prefers-color-scheme: light) {
     :root {
-      --bg: #081712;
-      --surface: #0E271B;
-      --surface-2: #0F2A1E;
-      --border: #1C4232;
-      --ink: #F1ECDF;
-      --ink-dim: #9BB0A2;
-      --ink-faint: #647A6C;
-      --accent: #E7C978;
-      --accent-deco: #D8B45A;
-      --ring: #D8B45A;
-      color-scheme: dark;
+      --bg: #F2F2F2;
+      --ink: #0A0A0A;
+      --label: #555555;
+      --muted: #555555;
+      --faint: #8C8C8C;
+      --divider: rgba(0, 0, 0, .08);
+      --glass: linear-gradient(160deg, rgba(255,255,255,.80) 0%, rgba(255,255,255,.42) 55%, rgba(255,255,255,.60) 100%);
+      --glass-hero: linear-gradient(150deg, rgba(255,255,255,.88) 0%, rgba(255,255,255,.50) 55%, rgba(255,255,255,.66) 100%);
+      --glass-border: rgba(255, 255, 255, .95);
+      --glass-hero-border: #FFFFFF;
+      --glass-highlight: #FFFFFF;
+      --glass-shadow: 0 10px 30px rgba(0, 0, 0, .10);
+      --tile: linear-gradient(160deg, rgba(0,0,0,.10), rgba(0,0,0,.03));
+      --tile-border: rgba(0, 0, 0, .08);
+      --tile-highlight: rgba(255, 255, 255, .9);
+      --pill: rgba(0, 0, 0, .07);
+      --pill-border: rgba(0, 0, 0, .16);
+      --button: linear-gradient(180deg, #2A2A2A, #000000);
+      --on-button: #FFFFFF;
+      --button-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+      --halo-1: rgba(0, 0, 0, .16);
+      --halo-2: rgba(0, 0, 0, .12);
+      --halo-3: rgba(0, 0, 0, .10);
     }
   }
 
-  * { box-sizing: border-box; }
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 
   body {
     margin: 0;
+    min-height: 100vh;
     background: var(--bg);
     color: var(--ink);
-    font-family: var(--font-sans);
-    font-variant-numeric: tabular-nums;
+    font-family: var(--ui);
+    font-size: 16px;
+    line-height: 1.6;
     -webkit-font-smoothing: antialiased;
   }
 
+  /* The app's three soft halos behind the glass. */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 23% 140px, var(--halo-1), transparent 300px),
+      radial-gradient(circle at 87% 48%, var(--halo-2), transparent 280px),
+      radial-gradient(circle at 18% calc(100% - 120px), var(--halo-3), transparent 260px);
+  }
+  [dir="rtl"] body::before { transform: scaleX(-1); }
+
+  html[lang="ar"] body { font-family: "Tajawal", var(--ui); }
+
+  .glass {
+    position: relative;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    border-radius: 22px;
+    box-shadow: var(--glass-shadow), inset 0 1px 0 var(--glass-highlight);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
+  }
+  .glass.hero {
+    background: var(--glass-hero);
+    border-color: var(--glass-hero-border);
+  }
+
+  .page { max-width: 780px; margin: 0 auto; padding: 28px 20px 40px; }
+
+  /* Header: the app's icon and name, the language switch. */
   .masthead {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 10px;
-    padding: 56px 24px 28px;
-    text-align: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
   }
-
-  .mark { width: 46px; height: 46px; }
-
+  .masthead img {
+    width: 48px;
+    height: 48px;
+    border-radius: 13px;
+    border: 1px solid var(--glass-border);
+  }
   .wordmark {
-    font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.22em;
-    color: var(--ink);
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1;
+    flex: 1;
+    min-width: 180px;
   }
-
   .wordmark span {
     display: block;
+    margin-top: 6px;
+    font-family: var(--ui);
     font-size: 11px;
     font-weight: 600;
-    letter-spacing: 0.3em;
-    color: var(--accent-deco);
-    margin-top: 2px;
+    letter-spacing: .18em;
+    color: var(--muted);
   }
+  html[lang="ar"] .wordmark span { letter-spacing: 0; font-size: 13px; }
 
-  .lang-switch {
-    display: flex;
-    gap: 6px;
-    margin-top: 18px;
-    padding: 4px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-  }
-
+  .lang-switch { display: flex; gap: 4px; padding: 4px; border-radius: 999px; }
   .lang-switch button {
-    font-family: inherit;
-    font-size: 13px;
-    font-weight: 600;
-    padding: 7px 16px;
-    border: none;
+    border: 0;
     border-radius: 999px;
+    padding: 7px 14px;
     background: transparent;
-    color: var(--ink-dim);
+    color: var(--muted);
+    font: 600 13px var(--ui);
     cursor: pointer;
   }
-
+  .lang-switch button[data-lang-btn="ar"] { font-family: "Tajawal", var(--ui); font-size: 14px; }
+  .lang-switch button:hover { color: var(--ink); }
   .lang-switch button[aria-selected="true"] {
-    background: var(--accent-deco);
-    color: var(--surface);
+    background: var(--button);
+    color: var(--on-button);
+    box-shadow: var(--button-shadow);
   }
 
-  .lang-switch button:focus-visible {
-    outline: 2px solid var(--ring);
-    outline-offset: 2px;
-  }
-
-  main {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 0 24px 96px;
-  }
-
+  /* Hero card: title, summary, date and contact, shortcuts. */
+  .intro { padding: 30px 30px 26px; margin-bottom: 40px; }
   .doc-title {
-    font-size: clamp(26px, 4vw, 34px);
-    font-weight: 700;
-    line-height: 1.2;
-    text-wrap: balance;
-    margin: 0 0 10px;
-  }
-
-  .doc-lede {
-    font-size: 16px;
-    line-height: 1.6;
-    color: var(--ink-dim);
-    margin: 0 0 20px;
-    max-width: 60ch;
-  }
-
-  [dir="rtl"] .doc-lede,
-  [dir="rtl"] .clause p { max-width: none; }
-
-  .meta-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 18px;
-    font-size: 13px;
-    color: var(--ink-faint);
-    padding-bottom: 32px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 40px;
-  }
-
-  .meta-row b { color: var(--ink-dim); font-weight: 600; }
-
-  nav.jump {
-    display: flex;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 56px;
-  }
-
-  nav.jump a {
-    font-size: 13px;
+    margin: 0 0 12px;
+    font-family: var(--serif);
     font-weight: 600;
-    color: var(--ink);
-    text-decoration: none;
-    padding: 9px 16px;
-    border: 1px solid var(--border);
+    font-size: clamp(30px, 6vw, 42px);
+    line-height: 1.08;
+  }
+  .doc-lede { margin: 0 0 18px; color: var(--label); }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .meta-row > span {
+    padding: 4px 12px;
     border-radius: 999px;
-    background: var(--surface);
-    transition: border-color 0.15s ease, color 0.15s ease;
+    background: var(--pill);
+    border: 1px solid var(--pill-border);
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .meta-row b { font-weight: 600; color: var(--muted); }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; }
+  .jump a {
+    display: inline-flex;
+    align-items: center;
+    height: 42px;
+    padding: 0 20px;
+    border-radius: 999px;
+    background: var(--button);
+    color: var(--on-button);
+    box-shadow: var(--button-shadow);
+    font-weight: 600;
+    font-size: 14px;
+    text-decoration: none;
+  }
+  .jump a + a {
+    background: var(--pill);
+    color: var(--ink);
+    border: 1px solid var(--pill-border);
+    box-shadow: none;
   }
 
-  nav.jump a:hover,
-  nav.jump a:focus-visible {
-    border-color: var(--ring);
-    color: var(--accent);
-  }
-
-  nav.jump a:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
-
-  section.doc { margin-bottom: 72px; scroll-margin-top: 24px; }
-
-  section.doc + section.doc {
-    padding-top: 56px;
-    border-top: 1px solid var(--border);
-  }
-
-  .doc-heading {
-    display: flex;
-    align-items: baseline;
-    gap: 12px;
-    margin: 0 0 28px;
-  }
-
-  .doc-heading .eyebrow {
+  /* One section per document, one glass card per clause. */
+  section.doc { margin-bottom: 44px; scroll-margin-top: 20px; }
+  .eyebrow {
     font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 0.14em;
+    font-weight: 600;
+    letter-spacing: .18em;
     text-transform: uppercase;
-    color: var(--ink-faint);
+    color: var(--muted);
   }
-
-  .doc-heading h2 {
-    font-size: 24px;
-    font-weight: 700;
-    margin: 4px 0 0;
-    text-wrap: balance;
+  html[lang="ar"] .eyebrow { letter-spacing: 0; font-size: 13px; }
+  section.doc h2 {
+    margin: 4px 0 18px;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(28px, 5vw, 34px);
+    line-height: 1.1;
   }
+  #privacyBody, #termsBody { display: grid; gap: 12px; }
 
   article.clause {
     display: grid;
     grid-template-columns: 40px 1fr;
-    gap: 18px;
-    margin-bottom: 30px;
-    scroll-margin-top: 24px;
+    gap: 16px;
+    padding: 18px 20px;
+    border-radius: 18px;
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow), inset 0 1px 0 var(--glass-highlight);
+    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(24px);
   }
-
   .medallion {
     width: 40px;
     height: 40px;
-    border-radius: 50%;
-    border: 1.5px solid var(--ring);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 14px;
-    font-weight: 700;
-    color: var(--accent);
-    flex-shrink: 0;
-  }
-
-  .clause h3 {
-    font-size: 16px;
-    font-weight: 700;
-    margin: 8px 0 10px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    background: var(--tile);
+    border: 1px solid var(--tile-border);
+    box-shadow: inset 0 1px 0 var(--tile-highlight);
+    font-weight: 600;
+    font-size: 15px;
     color: var(--ink);
   }
-
-  .clause p {
-    font-size: 15.5px;
-    line-height: 1.68;
-    color: var(--ink-dim);
-    margin: 0;
-    max-width: 62ch;
-  }
+  article.clause h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 600; line-height: 1.35; }
+  article.clause p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--label); }
 
   footer {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 32px 24px 64px;
-    border-top: 1px solid var(--border);
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
-    gap: 12px;
+    gap: 10px;
+    padding: 18px 22px;
+    border-radius: 18px;
     font-size: 13px;
-    color: var(--ink-faint);
+    color: var(--muted);
   }
-
-  footer a { color: var(--accent); text-decoration: none; }
+  footer a { color: var(--ink); font-weight: 600; text-decoration: none; }
   footer a:hover { text-decoration: underline; }
 
-  @media (max-width: 480px) {
-    article.clause { grid-template-columns: 32px 1fr; gap: 14px; }
-    .medallion { width: 32px; height: 32px; font-size: 12px; }
+  @media (max-width: 520px) {
+    .page { padding: 20px 14px 32px; }
+    .intro { padding: 22px 18px 20px; }
+    article.clause { grid-template-columns: 34px 1fr; gap: 12px; padding: 16px; }
+    .medallion { width: 34px; height: 34px; border-radius: 10px; font-size: 13px; }
   }
 </style>
 </head>
 <body>
+<div class="page">
 
 <header class="masthead">
-  <svg class="mark" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-    <defs>
-      <linearGradient id="goldGrad" x1="50" y1="0" x2="50" y2="100" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="var(--ring)" />
-        <stop offset="1" stop-color="var(--accent-deco)" />
-      </linearGradient>
-      <mask id="crescentMask">
-        <rect width="100" height="100" fill="black" />
-        <circle cx="50" cy="50" r="15" fill="white" />
-        <circle cx="58.25" cy="48.5" r="13.8" fill="black" />
-      </mask>
-    </defs>
-    <path d="M12,88 L12,46 Q12,8.4 50,8.4 Q88,8.4 88,46 L88,88"
-      stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M21,88 L21,49.6 Q21,17.4 50,17.4 Q79,17.4 79,49.6 L79,88"
-      stroke="url(#goldGrad)" stroke-width="2.2" stroke-linecap="round" />
-    <circle cx="50" cy="50" r="15" fill="url(#goldGrad)" mask="url(#crescentMask)" />
-    <polygon points="63,35 64.32,38.18 67.76,38.45 65.14,40.70 65.94,44.04 63,42.25 60.06,44.04 60.86,40.70 58.24,38.45 61.68,38.18" fill="url(#goldGrad)" />
-  </svg>
-  <div class="wordmark">QURAN PREMIUM<span id="wordmarkSub">MENTIONS LÉGALES</span></div>
-
-  <div class="lang-switch" role="tablist" aria-label="Langue / Language / اللغة">
+  <img src="icon.png" alt="" width="48" height="48" />
+  <div class="wordmark">Quran Kareem<span id="wordmarkSub">MENTIONS LÉGALES</span></div>
+  <div class="lang-switch glass" role="tablist" aria-label="Langue / Language / اللغة">
     <button type="button" data-lang-btn="fr" role="tab">Français</button>
     <button type="button" data-lang-btn="en" role="tab">English</button>
     <button type="button" data-lang-btn="ar" role="tab">العربية</button>
@@ -295,51 +295,46 @@
 </header>
 
 <main>
-  <h1 class="doc-title" id="docTitle"></h1>
-  <p class="doc-lede" id="docLede"></p>
-  <div class="meta-row">
-    <span><b id="metaUpdatedLabel"></b> <span id="metaUpdatedValue"></span></span>
-    <span><b id="metaContactLabel"></b> ziontech1998@gmail.com</span>
+  <div class="intro glass hero">
+    <h1 class="doc-title" id="docTitle"></h1>
+    <p class="doc-lede" id="docLede"></p>
+    <div class="meta-row">
+      <span><b id="metaUpdatedLabel"></b> <span id="metaUpdatedValue"></span></span>
+      <span><b id="metaContactLabel"></b> ziontech1998@gmail.com</span>
+    </div>
+    <nav class="jump" aria-label="Aller à">
+      <a href="#confidentialite" id="navPrivacyLink"></a>
+      <a href="#conditions" id="navTermsLink"></a>
+    </nav>
   </div>
 
-  <nav class="jump" aria-label="Aller à">
-    <a href="#confidentialite" id="navPrivacyLink"></a>
-    <a href="#conditions" id="navTermsLink"></a>
-  </nav>
-
   <section class="doc" id="confidentialite">
-    <div class="doc-heading">
-      <div>
-        <div class="eyebrow" id="privacyEyebrow"></div>
-        <h2 id="privacyTitle"></h2>
-      </div>
-    </div>
+    <div class="eyebrow" id="privacyEyebrow"></div>
+    <h2 id="privacyTitle"></h2>
     <div id="privacyBody"></div>
   </section>
 
   <section class="doc" id="conditions">
-    <div class="doc-heading">
-      <div>
-        <div class="eyebrow" id="termsEyebrow"></div>
-        <h2 id="termsTitle"></h2>
-      </div>
-    </div>
+    <div class="eyebrow" id="termsEyebrow"></div>
+    <h2 id="termsTitle"></h2>
     <div id="termsBody"></div>
   </section>
 </main>
 
-<footer>
-  <span id="footerCopy">© 2026 Quran Premium</span>
+<footer class="glass">
+  <span id="footerCopy">© 2026 Quran Kareem</span>
   <a href="mailto:ziontech1998@gmail.com">ziontech1998@gmail.com</a>
 </footer>
+
+</div>
 
 <script>
   var CONTENT = {
     fr: {
       title: "Politique de confidentialité &amp; conditions d'utilisation",
-      lede: "Ce document rassemble la politique de confidentialité et les conditions d'utilisation de l'application Quran Premium. Il correspond exactement au texte affiché dans l'application, sous Profil → À propos.",
+      lede: "Ce document rassemble la politique de confidentialité et les conditions d'utilisation de l'application Quran Kareem. Il correspond exactement au texte affiché dans l'application, sous Profil → À propos.",
       updatedLabel: "Dernière mise à jour :",
-      updatedValue: "14 juillet 2026",
+      updatedValue: "3 décembre 2026",
       contactLabel: "Contact :",
       wordmarkSub: "MENTIONS LÉGALES",
       navPrivacy: "Politique de confidentialité",
@@ -348,14 +343,14 @@
       privacyTitle: "Politique de confidentialité",
       termsEyebrow: "Document 2 / 2",
       termsTitle: "Conditions d'utilisation",
-      footerCopy: "© 2026 Quran Premium",
+      footerCopy: "© 2026 Quran Kareem",
       privacy: [
-        ["Aucun compte, aucune collecte de données personnelles",
-         "Quran Premium ne demande ni n'exige la création d'un compte. L'application ne collecte, ne transmet et ne vend aucune donnée personnelle identifiable (nom, e-mail, numéro de téléphone, etc.) à l'éditeur ou à des tiers."],
+        ["Utilisation sans compte",
+         "Quran Kareem fonctionne sans compte. L’application ne demande pas votre nom, votre adresse e-mail ni votre numéro de téléphone pour l’utiliser."],
         ["Données stockées uniquement sur votre appareil",
          "Vos favoris, signets, historique de lecture, réglages de lecture (thème, police, récitateur, langue) et votre progression restent stockés localement sur votre appareil (base de données locale). Rien de tout cela n'est envoyé sur un serveur : si vous désinstallez l'application ou effacez ses données, ces informations sont définitivement supprimées."],
-        ["Localisation (boussole Qibla)",
-         "Avec votre autorisation, l'application accède à votre position ponctuellement pour calculer la direction de la Qibla. Cette position est utilisée uniquement sur l'appareil, n'est jamais stockée ni transmise à l'éditeur ou à un tiers, et n'est pas suivie en arrière-plan."],
+        ["Localisation (prières et Qibla)",
+         "Avec votre autorisation, l’application peut accéder ponctuellement à votre position pour calculer les horaires de prière de votre lieu ou déterminer la direction de la Qibla. Pour les horaires de prière, le lieu choisi, ses coordonnées et son fuseau horaire sont enregistrés sur votre appareil. Vous pouvez aussi choisir une ville manuellement. La recherche d’une ville et la conversion des coordonnées en nom de lieu utilisent le service de géocodage du système, qui peut traiter le nom de la ville ou les coordonnées. L’application n’effectue pas de suivi continu de votre position."],
         ["Notifications",
          "Les notifications (par exemple un rappel de lecture) sont programmées localement par l'application sur votre appareil. Elles ne reposent pas sur un service de notification push distant et ne nécessitent donc pas l'envoi d'identifiant à un serveur."],
         ["Services tiers utilisés pour le contenu",
@@ -371,13 +366,13 @@
       ],
       terms: [
         ["Acceptation des conditions",
-         "En installant et en utilisant Quran Premium (« l'application »), vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord avec l'une de ces conditions, veuillez ne pas utiliser l'application."],
+         "En installant et en utilisant Quran Kareem (« l'application »), vous acceptez les présentes conditions d'utilisation. Si vous n'êtes pas d'accord avec l'une de ces conditions, veuillez ne pas utiliser l'application."],
         ["Description du service",
-         "Quran Premium est une application de lecture, d'écoute et de mémorisation du Coran : affichage du Coran (Mushaf en pages ou en texte), traductions, récitations audio, boussole Qibla, favoris, historique de lecture et outils de mémorisation. L'application ne nécessite aucune création de compte."],
+         "Quran Kareem est une application de lecture, d'écoute et de mémorisation du Coran : affichage du Coran (Mushaf en pages ou en texte), traductions, récitations audio, boussole Qibla, favoris, historique de lecture et outils de mémorisation. L'application ne nécessite aucune création de compte."],
         ["Utilisation autorisée",
          "Vous vous engagez à utiliser l'application à des fins personnelles, éducatives et religieuses, dans le respect du contenu religieux qu'elle propose. Il est interdit d'exploiter l'application à des fins illégales, de tenter d'en extraire, redistribuer ou revendre le contenu à des fins commerciales sans autorisation des ayants droit concernés, ou de perturber son fonctionnement technique."],
         ["Contenu et propriété intellectuelle",
-         "Le texte coranique est un texte religieux du domaine public. Les traductions, translittérations et récitations audio proposées dans l'application proviennent de services tiers publics (dont Al Quran Cloud, Quran.com et Islamic Network) et restent la propriété de leurs auteurs ou ayants droit respectifs. Le nom, le logo et les éléments de design propres à Quran Premium restent la propriété de l'éditeur de l'application."],
+         "Le texte coranique est un texte religieux du domaine public. Les traductions, translittérations et récitations audio proposées dans l'application proviennent de services tiers publics (dont Al Quran Cloud, Quran.com et Islamic Network) et restent la propriété de leurs auteurs ou ayants droit respectifs. Le nom, le logo et les éléments de design propres à Quran Kareem restent la propriété de l'éditeur de l'application."],
         ["Absence de garantie",
          "L'application est fournie « en l'état ». Bien que le plus grand soin soit apporté à l'exactitude du texte coranique et des traductions affichées, l'éditeur ne peut garantir l'absence totale d'erreur et invite tout utilisateur constatant une inexactitude à le signaler. L'application dépend de services tiers (API et CDN externes) dont la disponibilité ne peut être garantie en permanence."],
         ["Limitation de responsabilité",
@@ -390,9 +385,9 @@
     },
     en: {
       title: "Privacy Policy &amp; Terms of Use",
-      lede: "This document brings together the privacy policy and terms of use for the Quran Premium app. It matches exactly the text shown in the app, under Profile → About.",
+      lede: "This document brings together the privacy policy and terms of use for the Quran Kareem app. It matches exactly the text shown in the app, under Profile → About.",
       updatedLabel: "Last updated:",
-      updatedValue: "July 14, 2026",
+      updatedValue: "December 3, 2026",
       contactLabel: "Contact:",
       wordmarkSub: "LEGAL",
       navPrivacy: "Privacy Policy",
@@ -401,14 +396,14 @@
       privacyTitle: "Privacy Policy",
       termsEyebrow: "Document 2 / 2",
       termsTitle: "Terms of Use",
-      footerCopy: "© 2026 Quran Premium",
+      footerCopy: "© 2026 Quran Kareem",
       privacy: [
-        ["No account, no personal data collection",
-         "Quran Premium does not require or request account creation. The app does not collect, transmit, or sell any personally identifiable data (name, email, phone number, etc.) to the publisher or to third parties."],
+        ["Use without an account",
+         "You can use Quran Kareem without an account. The app does not ask for your name, email address, or phone number to use it."],
         ["Data stored only on your device",
          "Your favorites, bookmarks, reading history, reading preferences (theme, font, reciter, language) and progress remain stored locally on your device (local database). None of this is sent to a server: if you uninstall the app or clear its data, this information is permanently deleted."],
-        ["Location (Qibla compass)",
-         "With your permission, the app accesses your location on a one-off basis to calculate the Qibla direction. This location is used only on the device, is never stored or transmitted to the publisher or a third party, and is not tracked in the background."],
+        ["Location (prayer times and Qibla)",
+         "With your permission, the app may access your location when needed to determine where to calculate prayer times or to find the Qibla direction. For prayer times, the selected place, its coordinates, and its time zone are stored on your device. You can also choose a city manually. City searches and looking up the name of a place from coordinates use the operating system’s geocoding service, which may process the city name or coordinates. The app does not continuously track your location."],
         ["Notifications",
          "Notifications (for example a reading reminder) are scheduled locally by the app on your device. They do not rely on a remote push-notification service and therefore do not require sending an identifier to a server."],
         ["Third-party services used for content",
@@ -424,13 +419,13 @@
       ],
       terms: [
         ["Acceptance of the terms",
-         "By installing and using Quran Premium (“the app”), you accept these terms of use. If you do not agree with any of these terms, please do not use the app."],
+         "By installing and using Quran Kareem (“the app”), you accept these terms of use. If you do not agree with any of these terms, please do not use the app."],
         ["Description of the service",
-         "Quran Premium is an app for reading, listening to, and memorizing the Quran: Quran display (Mushaf pages or plain text), translations, audio recitations, Qibla compass, favorites, reading history, and memorization tools. The app does not require creating an account."],
+         "Quran Kareem is an app for reading, listening to, and memorizing the Quran: Quran display (Mushaf pages or plain text), translations, audio recitations, Qibla compass, favorites, reading history, and memorization tools. The app does not require creating an account."],
         ["Permitted use",
          "You agree to use the app for personal, educational, and religious purposes, with respect for the religious content it provides. It is prohibited to use the app for unlawful purposes, to attempt to extract, redistribute, or resell its content for commercial purposes without authorization from the relevant rights holders, or to disrupt its technical operation."],
         ["Content and intellectual property",
-         "The Quranic text is a religious text in the public domain. The translations, transliterations, and audio recitations offered in the app come from public third-party services (including Al Quran Cloud, Quran.com, and Islamic Network) and remain the property of their respective authors or rights holders. The Quran Premium name, logo, and design elements remain the property of the app's publisher."],
+         "The Quranic text is a religious text in the public domain. The translations, transliterations, and audio recitations offered in the app come from public third-party services (including Al Quran Cloud, Quran.com, and Islamic Network) and remain the property of their respective authors or rights holders. The Quran Kareem name, logo, and design elements remain the property of the app's publisher."],
         ["No warranty",
          "The app is provided “as is.” While great care is taken to ensure the accuracy of the Quranic text and translations displayed, the publisher cannot guarantee the complete absence of errors and invites any user who notices an inaccuracy to report it. The app depends on third-party services (external APIs and CDNs) whose availability cannot be guaranteed at all times."],
         ["Limitation of liability",
@@ -443,9 +438,9 @@
     },
     ar: {
       title: "سياسة الخصوصية وشروط الاستخدام",
-      lede: "يجمع هذا المستند سياسة الخصوصية وشروط الاستخدام الخاصة بتطبيق Quran Premium، وهو مطابق تمامًا للنص المعروض في التطبيق، ضمن الملف الشخصي ← حول التطبيق.",
+      lede: "يجمع هذا المستند سياسة الخصوصية وشروط الاستخدام الخاصة بتطبيق Quran Kareem، وهو مطابق تمامًا للنص المعروض في التطبيق، ضمن الملف الشخصي ← حول التطبيق.",
       updatedLabel: "آخر تحديث:",
-      updatedValue: "14 يوليو 2026",
+      updatedValue: "3 ديسمبر 2026",
       contactLabel: "التواصل:",
       wordmarkSub: "الشؤون القانونية",
       navPrivacy: "سياسة الخصوصية",
@@ -454,14 +449,14 @@
       privacyTitle: "سياسة الخصوصية",
       termsEyebrow: "المستند 2 / 2",
       termsTitle: "شروط الاستخدام",
-      footerCopy: "© 2026 Quran Premium — جميع الحقوق محفوظة",
+      footerCopy: "© 2026 Quran Kareem — جميع الحقوق محفوظة",
       privacy: [
-        ["لا يوجد حساب، ولا جمع لبيانات شخصية",
-         "لا يتطلب تطبيق Quran Premium إنشاء حساب. لا يقوم التطبيق بجمع أو نقل أو بيع أي بيانات شخصية يمكن التعرف عليها (الاسم، البريد الإلكتروني، رقم الهاتف، إلخ) للناشر أو لأطراف ثالثة."],
+        ["الاستخدام دون حساب",
+         "يمكنك استخدام تطبيق Quran Kareem دون إنشاء حساب. لا يطلب التطبيق اسمك أو عنوان بريدك الإلكتروني أو رقم هاتفك لاستخدامه."],
         ["البيانات مخزَّنة محليًا على جهازك فقط",
          "تبقى مفضلاتك وإشاراتك المرجعية وسجل قراءتك وإعدادات القراءة (المظهر، الخط، القارئ، اللغة) وتقدمك مخزَّنة محليًا على جهازك (قاعدة بيانات محلية). لا شيء من هذا يُرسل إلى خادم: إذا قمت بإلغاء تثبيت التطبيق أو مسح بياناته، تُحذف هذه المعلومات نهائيًا."],
-        ["تحديد الموقع (بوصلة القبلة)",
-         "بإذنك، يصل التطبيق إلى موقعك بشكل مؤقت لحساب اتجاه القبلة. يُستخدم هذا الموقع فقط على الجهاز، ولا يُخزَّن أو يُنقل أبدًا إلى الناشر أو إلى طرف ثالث، ولا تتم متابعته في الخلفية."],
+        ["تحديد الموقع (مواقيت الصلاة والقبلة)",
+         "بإذنك، يمكن للتطبيق الوصول إلى موقعك عند الحاجة لتحديد مكان احتساب مواقيت الصلاة أو لمعرفة اتجاه القبلة. تُحفَظ على جهازك بيانات المكان المختار لمواقيت الصلاة، بما فيها إحداثياته ومنطقته الزمنية. ويمكنك أيضًا اختيار مدينة يدويًا. يستخدم البحث عن مدينة أو معرفة اسم مكان من إحداثياته خدمة الترميز الجغرافي في نظام التشغيل، وقد تعالج هذه الخدمة اسم المدينة أو إحداثياتها. لا يتتبّع التطبيق موقعك باستمرار."],
         ["الإشعارات",
          "تتم برمجة الإشعارات (مثل تذكير بالقراءة) محليًا بواسطة التطبيق على جهازك. لا تعتمد هذه الإشعارات على خدمة إشعارات فورية عن بُعد، وبالتالي لا تتطلب إرسال أي معرّف إلى خادم."],
         ["خدمات الطرف الثالث المستخدمة للمحتوى",
@@ -477,13 +472,13 @@
       ],
       terms: [
         ["قبول الشروط",
-         "من خلال تثبيت واستخدام Quran Premium (“التطبيق”)، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على أي من هذه الشروط، يُرجى عدم استخدام التطبيق."],
+         "من خلال تثبيت واستخدام Quran Kareem (“التطبيق”)، فإنك توافق على شروط الاستخدام هذه. إذا كنت لا توافق على أي من هذه الشروط، يُرجى عدم استخدام التطبيق."],
         ["وصف الخدمة",
-         "Quran Premium هو تطبيق لقراءة القرآن الكريم والاستماع إليه وحفظه: عرض القرآن (صفحات المصحف أو النص)، والترجمات، والتلاوات الصوتية، وبوصلة القبلة، والمفضلات، وسجل القراءة، وأدوات الحفظ. لا يتطلب التطبيق إنشاء أي حساب."],
+         "Quran Kareem هو تطبيق لقراءة القرآن الكريم والاستماع إليه وحفظه: عرض القرآن (صفحات المصحف أو النص)، والترجمات، والتلاوات الصوتية، وبوصلة القبلة، والمفضلات، وسجل القراءة، وأدوات الحفظ. لا يتطلب التطبيق إنشاء أي حساب."],
         ["الاستخدام المسموح به",
          "أنت تلتزم باستخدام التطبيق لأغراض شخصية وتعليمية ودينية، مع احترام المحتوى الديني الذي يقدمه. يُحظر استغلال التطبيق لأغراض غير قانونية، أو محاولة استخراج أو إعادة توزيع أو إعادة بيع المحتوى لأغراض تجارية دون إذن من أصحاب الحقوق المعنيين، أو تعطيل عمله التقني."],
         ["المحتوى والملكية الفكرية",
-         "النص القرآني نص ديني يقع في الملكية العامة. الترجمات والنقل الصوتي والتلاوات الصوتية المقدمة في التطبيق تأتي من خدمات عامة تابعة لأطراف ثالثة (بما في ذلك Al Quran Cloud وQuran.com وIslamic Network) وتبقى ملكًا لأصحابها أو لأصحاب الحقوق المعنيين. يبقى اسم Quran Premium وشعاره وعناصر تصميمه الخاصة ملكًا لناشر التطبيق."],
+         "النص القرآني نص ديني يقع في الملكية العامة. الترجمات والنقل الصوتي والتلاوات الصوتية المقدمة في التطبيق تأتي من خدمات عامة تابعة لأطراف ثالثة (بما في ذلك Al Quran Cloud وQuran.com وIslamic Network) وتبقى ملكًا لأصحابها أو لأصحاب الحقوق المعنيين. يبقى اسم Quran Kareem وشعاره وعناصر تصميمه الخاصة ملكًا لناشر التطبيق."],
         ["عدم الضمان",
          "يُقدَّم التطبيق “كما هو”. على الرغم من العناية الكبيرة المبذولة لضمان دقة النص القرآني والترجمات المعروضة، لا يمكن للناشر ضمان الغياب التام للأخطاء، ويدعو أي مستخدم يلاحظ عدم دقة إلى الإبلاغ عنها. يعتمد التطبيق على خدمات تابعة لأطراف ثالثة (واجهات برمجة تطبيقات وشبكات توصيل محتوى خارجية) لا يمكن ضمان توفرها بشكل دائم."],
         ["تحديد المسؤولية",
@@ -507,7 +502,7 @@
     var c = CONTENT[lang] || CONTENT.fr;
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-    document.title = 'Quran Premium — ' + c.privacyTitle + ' / ' + c.termsTitle;
+    document.title = 'Quran Kareem — ' + c.privacyTitle + ' / ' + c.termsTitle;
 
     document.getElementById('wordmarkSub').textContent = c.wordmarkSub;
     document.getElementById('docTitle').innerHTML = c.title;
